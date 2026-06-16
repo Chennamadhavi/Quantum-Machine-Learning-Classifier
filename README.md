@@ -191,19 +191,19 @@ python -m pip install -r requirements.txt
 Run the classical model:
 
 ```bash
-python src/classical_iris.py
+python classical_iris.py
 ```
 
 Run the quantum classifier:
 
 ```bash
-python src/vqc_iris.py
+python vqc_iris.py
 ```
 
 Compare all models:
 
 ```bash
-python src/compare_models.py
+python compare_models.py
 ```
 
 ---
